@@ -1,0 +1,50 @@
+.business-indicators {
+  margin: 18px 0;
+  padding: 22px;
+}
+.business-indicators header,
+.disk-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+.business-indicators header {
+  justify-content: space-between;
+}
+.business-indicators dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 16px;
+  margin: 18px 0;
+}
+.business-indicators dd {
+  margin: 5px 0;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+.business-indicators dt,
+.business-indicators summary {
+  font-size: 0.86rem;
+}
+.business-indicators summary {
+  cursor: pointer;
+}
+.disk-row > * {
+  flex: 1;
+  min-width: 85px;
+}
+.disk-row button {
+  flex: 0;
+  min-width: 36px;
+}
+.unit-fields fieldset,
+.equipment-group {
+  min-width: 0;
+}
+.unit-fields article {
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}

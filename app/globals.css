@@ -1,0 +1,13 @@
+@import "../src/ui/styles/base.css";
+@import "../src/ui/styles/navigation.css";
+@import "../src/ui/styles/overview.css";
+@import "../src/ui/styles/inventory.css";
+@import "../src/ui/styles/catalog.css";
+@import "../src/ui/styles/team-orders.css";
+@import "../src/ui/styles/forms.css";
+@import "../src/ui/styles/responsive.css";
+@import "../src/ui/styles/palette.css";
+@import "../src/ui/styles/theme.css";
+@import "../src/ui/styles/accounts.css";
+@import "../src/ui/styles/storefront.css";
+@import "../src/ui/styles/workshop.css";

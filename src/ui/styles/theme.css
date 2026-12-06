@@ -1,0 +1,11 @@
+.theme-toggle { display:flex; align-items:center; gap:7px; padding:8px 10px; border:1px solid var(--line); border-radius:8px; color:var(--ink); background:var(--surface); white-space:nowrap; }
+.equipment-group { margin:0; padding:14px; border:1px solid var(--line); border-radius:8px; display:grid; grid-template-columns:1fr 1fr; gap:14px; min-width:0; }
+.equipment-group legend { padding:0 6px; font-weight:600; }
+.check-label { display:flex; align-items:center; gap:8px; }
+.check-label input { width:auto; }
+.legacy-specs { padding:12px; border:1px solid var(--line); border-radius:8px; }
+.stats-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+@media(max-width:700px) { .theme-toggle span { display:none; } .stats-grid { grid-template-columns:1fr; } .equipment-group { grid-template-columns:1fr; } .equipment-group .span-2 { grid-column:1; } }
+:root[data-theme="dark"] { --green: #7bceb0; --green-dark: #12513f; }
+:root[data-theme="dark"] .btn.primary,
+:root[data-theme="dark"] .brand-icon { background: #176c57; color: #fff; }
