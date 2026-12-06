@@ -1,3 +1,5 @@
+import path from "node:path";
+
 export function remoteConnection(value) {
   if (!value) throw Error("Configurá DATABASE_URL en el entorno del servidor.");
   const url = new URL(value);
@@ -13,6 +15,17 @@ export function remoteConnection(value) {
         "La conexión externa requiere TLS con verificación del certificado.",
       );
     url.searchParams.set("sslmode", "verify-full");
+    const host = url.searchParams.get("host") || url.hostname;
+    if (
+      (host.endsWith(".pooler.supabase.com") ||
+        /^db\.[a-z0-9]+\.supabase\.co$/.test(host)) &&
+      !url.searchParams.has("sslrootcert")
+    ) {
+      url.searchParams.set(
+        "sslrootcert",
+        path.join(process.cwd(), "src/infrastructure/supabase-root-2021.crt"),
+      );
+    }
   }
   return { connectionString: url.href, connectionTimeoutMillis: 10000 };
 }
